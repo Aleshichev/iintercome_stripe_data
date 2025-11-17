@@ -19,6 +19,7 @@ It fetches users from both systems, updates missing emails, and merges duplicate
 
 ## 📂 Project Structure
 project/
+```
 │── main.py # main pipeline runner
 │── stripe_utils.py # Stripe data fetcher
 │── leads_utils.py # Intercom leads fetcher
@@ -28,7 +29,7 @@ project/
 │── program.log # Log file
 │── .env # Environment variables
 |── utils # Get admin id / Get tag id
----
+```
 
 ## ⚙️ Setup
 
